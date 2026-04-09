@@ -68,6 +68,6 @@ Truy cập `http://localhost:3000` trên trình duyệt để sử dụng ứng 
 
 _(Ghi chú: Điền vai trò thực tế của từng thành viên trong quá trình làm hackathon/bài tập này)_
 
-- **Nguyễn Ngọc Khánh Duy**: Thiết kế kiến trúc AI, viết System Prompt, tích hợp LangChain và FastAPI.
+- **Nguyễn Ngọc Khánh Duy**: Thiết kế kiến trúc AI, viết System Prompt.
 - **Nguyễn Ngọc Hưng**: Phát triển giao diện Frontend (Next.js), làm luồng Chatbot cho bệnh nhân.
 - **Nguyễn Ngọc Hiếu**: Xây dựng DB Supabase, luồng Thin Human-Triage (Realtime Queue) cho Điều dưỡng.
